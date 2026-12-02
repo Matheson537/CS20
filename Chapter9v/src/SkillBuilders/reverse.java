@@ -1,4 +1,4 @@
-package skillbuilders;
+package SkillBuilders;
 
 public class reverse
 
